@@ -1,9 +1,9 @@
 // PERSONALISE YOUR PORTFOLIO HERE.
 // Replace the example details below with your own information.
 
-const yourEmail = "your.email@example.com";
-const yourGithub = "https://github.com/your-username";
-const swasthyaVoiceUrl = ""; // Paste your live project URL between the quotes.
+const yourEmail = "anjalisaikeerthi334@gmail.com";
+const yourGithub = "https://github.com/anjali7-ai";
+const swasthyaVoiceUrl = "https://anjali7-ai.github.io/SwasthyaVoice/"; // Paste your live project URL between the quotes.
 
 document.getElementById("emailLink").href = `mailto:${yourEmail}`;
 document.getElementById("githubLink").href = yourGithub;
